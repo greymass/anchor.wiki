@@ -52,7 +52,7 @@ Below is the JSON format which eos-voter will export/import transactions in.
         ],
         "transaction_extensions": []
       },
-      "signatures": []
+      "signatures": [ ... ]
     }
   }
 }
