@@ -4,6 +4,13 @@ Below is the JSON format which eos-voter will export/import transactions in.
 - These can be loaded and signed with either a hot or cold wallet.
 - These can be loaded and broadcast with either a hot or watch wallet.
 
+### Object Structure
+
+The object itself contains two elements:
+
+- `contract`: The ABI and account_name, both which are returned as the results of the EOSJS `eos.getAbi(account_name)` method.
+- `transaction`: The transaction response from EOSJS after issuing a transaction with `{ sign: false }`.
+
 ```js
 {
   "contract": {
